@@ -4,7 +4,7 @@ It draws comparisons between county government expenditure on hospitality and ca
 
 ## Usage
 
-* Navigate to https://biscuitindex.codeforkenya.org/
+* Navigate to https://biscuitindex.codeforkenya.org on a web browser.
 * Select a comparison category (e.g. "Monthly House Rent") from the first drop-down menu.
 ![](https://goo.gl/nsYqet)
 * Enter the amount (in Kshs.) that you spend on house rent.
